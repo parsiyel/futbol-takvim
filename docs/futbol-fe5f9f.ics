@@ -3721,7 +3721,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T204500
 DTEND;TZID=Europe/Istanbul:20261208T224500
 DTSTAMP:20261208T174500Z
 UID:CL-19@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 4-
+ 2
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3730,7 +3731,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T204500
 DTEND;TZID=Europe/Istanbul:20261208T224500
 DTSTAMP:20261208T174500Z
 UID:CL-20@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 3-
+ 2
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3739,7 +3741,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-21@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 3-
+ 5
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3748,7 +3751,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-22@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-
+ 1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3757,7 +3761,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-23@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-
+ 0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3766,7 +3771,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-24@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-
+ 1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3775,7 +3781,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-25@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-
+ 1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3784,7 +3791,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-26@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-
+ 1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -3793,7 +3801,8 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-27@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · TRT 1
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · TRT 1\nSkor: 3-
+ 3
 LOCATION:TRT 1
 BEGIN:VALARM
 ACTION:DISPLAY
