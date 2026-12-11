@@ -516,7 +516,7 @@ DTSTART;TZID=Europe/Istanbul:20261210T230000
 DTEND;TZID=Europe/Istanbul:20261211T010000
 DTSTAMP:20261210T200000Z
 UID:EL-27@futbol-takvim
-DESCRIPTION:Avrupa Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Avrupa Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 4-0
 LOCATION:tabii
 BEGIN:VALARM
 ACTION:DISPLAY
