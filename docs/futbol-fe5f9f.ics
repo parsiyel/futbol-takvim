@@ -2969,9 +2969,9 @@ DTSTART;TZID=Europe/Istanbul:20261124T204500
 DTEND;TZID=Europe/Istanbul:20261124T224500
 DTSTAMP:20261124T174500Z
 UID:CL-2@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 5. Hafta · TRT 1\nSkor: 1-
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 5. Hafta · tabii\nSkor: 1-
  0
-LOCATION:TRT 1
+LOCATION:tabii
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ Galatasaray – Aston Villa
@@ -3801,9 +3801,9 @@ DTSTART;TZID=Europe/Istanbul:20261208T230000
 DTEND;TZID=Europe/Istanbul:20261209T010000
 DTSTAMP:20261208T200000Z
 UID:CL-27@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · TRT 1\nSkor: 3-
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 3-
  3
-LOCATION:TRT 1
+LOCATION:tabii
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ AEK Athens – Galatasaray
@@ -3891,9 +3891,9 @@ DTSTART;TZID=Europe/Istanbul:20261209T230000
 DTEND;TZID=Europe/Istanbul:20261210T010000
 DTSTAMP:20261209T200000Z
 UID:CL-35@futbol-takvim
-DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · TRT 1\nSkor: 2-
+DESCRIPTION:Şampiyonlar Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-
  2
-LOCATION:TRT 1
+LOCATION:tabii
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⚽ LASK – Fenerbahçe
@@ -4292,7 +4292,7 @@ DTSTART;TZID=Europe/Istanbul:20261213T190000
 DTEND;TZID=Europe/Istanbul:20261213T210000
 DTSTAMP:20261213T160000Z
 UID:SL-317916@futbol-takvim
-DESCRIPTION:Süper Lig · 15. Hafta · TOD
+DESCRIPTION:Süper Lig · 15. Hafta · TOD\nSkor: 3-1
 LOCATION:TOD
 BEGIN:VALARM
 ACTION:DISPLAY
