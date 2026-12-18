@@ -4329,7 +4329,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-37@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 4-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4338,7 +4338,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-38@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 4-2
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4347,7 +4347,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-39@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-2
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4356,7 +4356,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-40@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 6-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4365,7 +4365,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-41@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4374,7 +4374,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-42@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-1
 LOCATION:tabii
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -4393,7 +4393,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-43@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4402,7 +4402,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-44@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4411,7 +4411,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-45@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-2
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4420,7 +4420,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-46@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 2-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4429,7 +4429,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-47@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4438,7 +4438,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-48@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-6
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4447,7 +4447,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-49@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-3
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4456,7 +4456,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-50@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 1-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4465,7 +4465,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-51@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 5-1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4474,7 +4474,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-52@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-0
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4483,7 +4483,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-53@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 4-1
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
@@ -4492,7 +4492,7 @@ DTSTART;TZID=Europe/Istanbul:20261217T230000
 DTEND;TZID=Europe/Istanbul:20261218T010000
 DTSTAMP:20261217T200000Z
 UID:UECL-54@futbol-takvim
-DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii
+DESCRIPTION:Konferans Ligi · Lig Aşaması 6. Hafta · tabii\nSkor: 0-3
 LOCATION:tabii
 END:VEVENT
 BEGIN:VEVENT
